@@ -1,0 +1,16 @@
+[package]
+name = "server"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+bitcode = { workspace = true }
+dashmap = "6.2.1"
+futures-channel = "0.3.32"
+futures-util = "0.3.32"
+sled = "0.34.7"
+snafu = { workspace = true }
+tokio = { version = "1.52.3", features = ["full"] }
+tokio-tungstenite = "0.29.0"
+uuid = { version = "1.23.2", features = ["v8"] }
+chacha20-poly1305 = { git = "https://github.com/RustCrypto/AEADs", package = "chacha20poly1305", features = ["zeroize", "arrayvec", "bytes"] }

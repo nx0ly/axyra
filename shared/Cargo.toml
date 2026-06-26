@@ -1,0 +1,10 @@
+[package]
+name = "shared"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+bitcode = { workspace = true }
+x25519-dalek = { workspace = true }
+ml-kem = { workspace = true }
+bytes = { version = "1", features = ["serde"] }

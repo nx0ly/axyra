@@ -1,0 +1,6 @@
+[build]
+# https://github.com/dalek-cryptography/curve25519-dalek/tree/main/curve25519-dalek
+rustflags = ['--cfg=curve25519_dalek_backend="unstable_avx512"']
+
+[target.wasm32-unknown-unknown]
+rustflags = ['--cfg', 'getrandom_backend="wasm_js"']
